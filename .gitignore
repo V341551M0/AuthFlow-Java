@@ -1,0 +1,21 @@
+# VS Code
+.vscode/
+
+# Arquivos compilados Java
+*.class
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+
+# Sistema Linux
+.DS_Store
+
+# Sistema Windows
+Thumbs.db
+desktop.ini
+
+# Bibliotecas externas
+mysql-connector-j-*.jar
